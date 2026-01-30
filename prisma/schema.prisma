@@ -1,0 +1,14 @@
+// Você pode apagar este arquivo antes de entregar aos alunos,
+// se quiser que eles criem o modelo do zero.
+
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+
+// TODO Definir Modelos.
